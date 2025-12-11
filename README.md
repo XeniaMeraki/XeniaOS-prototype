@@ -14,6 +14,9 @@ It can be used by first installing [Bluefin](https://projectbluefin.io/) (or any
 `sudo bootc switch ghcr.io/xeniameraki/xeniaos`
 
 
+Edit: This old flavor of XeniaOS is archived in favor of the new Arch version, the rebase command redirects to that version now, the Fedora Noctalia version is archived for historical reference, the up to date and active project may be found here: https://github.com/XeniaMeraki/XeniaOS
+
+
 ## Featuressss
 
 
